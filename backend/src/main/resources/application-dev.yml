@@ -1,0 +1,4 @@
+# 开发环境：开启 SQL 日志便于调试
+mybatis:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
