@@ -1,9 +1,9 @@
-# 🏫 Chengdu University of Technology Smart Campus (CDUTVisitor-Service)
+#🏫成都理工大学智慧校园（CDUTVisitor-Service）
 # 成都理工大学智慧校园导览系统
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
-![Docker](https://img.shields.io/badge/docker-compose-green.svg)
-![Spring Boot](https://img.shields.io/badge/SpringBoot-3.x-brightgreen.svg)
+!(许可证)(https://img.shields.io/badge/license-MIT-blue.svg)
+(码头工人)! (https://img.shields.io/badge/docker-compose-green.svg)
+！(弹簧引导)(https://img.shields.io/badge/springboot - 3. x - brightgreen.svg)
 ![Vue](https://img.shields.io/badge/Vue.js-3.x-4FC08D.svg)
 ![PostGIS](https://img.shields.io/badge/PostGIS-3.5-blue.svg)
 
@@ -39,7 +39,7 @@
 * **数据库**：PostgreSQL 16
     * ➕ **PostGIS** (处理地理空间几何数据)
     * ➕ **pgRouting** (核心：处理路径规划算法)
-* **运维**：Docker & Docker Compose
+** *运维**:Docker &； Docker Compose
 
 ---
 
@@ -57,12 +57,12 @@
 
 ### 1. 环境准备
 在开始之前，请确保你的电脑上已经安装了：
-* [Git](https://git-scm.com/)
-* [Docker Desktop](https://www.docker.com/products/docker-desktop/) (Windows/Mac) 或 Docker Engine (Linux)
+* (Git) (https://git-scm.com/)
+* [Docker Desktop](https://www.docker.com/products/docker-desktop/) （Windows/Mac）或Docker Engine （Linux）
 
 ### 2. 下载项目
 打开终端 (Terminal/PowerShell/CMD)，执行：
-```bash
+”“bash
 # 请将下面的 URL 替换为你实际的 GitHub 仓库地址
 git clone [https://github.com/你的用户名/CDUTVisitor-Service.git](https://github.com/你的用户名/CDUTVisitor-Service.git)
 cd CDUTVisitor-Service
@@ -91,7 +91,7 @@ API 文档（Swagger）：http://localhost:8081/cdutvisitor/swagger-ui.html
 1. 前置准备 (Prerequisites)
 你需要在电脑上安装以下软件：
 
-Java JDK 17+
+Java JDK 17
 
 Node.js 16+ (建议使用 LTS 版本)
 
@@ -143,7 +143,7 @@ npm install --registry=[https://registry.npmmirror.com](https://registry.npmmirr
 启动开发服务器：
 npm run dev
 # 或者
-npm run serve
+NPM run serve
 
 访问：http://localhost:8080 (端口视具体配置而定)
 
@@ -205,7 +205,7 @@ Q3：报错“5432港已分配”？
 Q4: 怎么彻底重置数据库？
 如果你把数据搞乱了，想恢复初始状态，请执行以下命令（慎用，会删除所有数据）：
 
-docker compose down -v
+Docker compose down -v
 Docker compose up -d
 
 👨‍💻 开发者指南
